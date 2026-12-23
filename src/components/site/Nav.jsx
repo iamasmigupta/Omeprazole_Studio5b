@@ -15,7 +15,7 @@ export const Nav = ({ onProcess }) => {
         {NAV.map((item, i) => <button data-testid={`nav-${item.id}`} key={item.id} onClick={() => go(item.id)}>{`0${i + 1}`} {item.label}</button>)}
         <button className="nav-note" data-testid="process-note-open" onClick={() => { setOpen(false); onProcess(); }}>Process note <ArrowUpRight size={14} /></button>
       </div>
-      <button className="menu-button" aria-label="Toggle menu" data-testid="mobile-menu-toggle" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
+      <button className="menu-button" aria-label="Toggle menu" aria-expanded={open} data-testid="mobile-menu-toggle" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
     </nav>
   );
 };

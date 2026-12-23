@@ -12,7 +12,7 @@ const TOKENS = [
 const Pump = ({ y, locked, fresh }) => (
   <g transform={`translate(455 ${y - 23})`} className={`sim-pump ${locked ? "sim-pump--locked" : ""} ${fresh ? "sim-pump--new" : ""}`}>
     <rect width="30" height="46" rx="10" />
-    {!locked && [0, 1, 2].map((i) => <text key={i} className="sim-ion" x="40" y="28" style={{ animationDelay: `${i * 0.5}s` }}>H⁺</text>)}
+    {!locked && [0, 1, 2].map((i) => <text key={i} className="sim-ion" x="40" y="28" aria-hidden="true" style={{ animationDelay: `${i * 0.5}s` }}>H⁺</text>)}
     {fresh && <text className="sim-new" x="-8" y="-8">NEW PUMP</text>}
   </g>
 );
@@ -24,13 +24,13 @@ export const MechanismScene = ({ stage, withDrug }) => {
   return (
     <svg className="sim-svg" viewBox="0 0 640 380" role="img" aria-label={`Simulation of a parietal cell, stage ${stage + 1}`} data-testid="mechanism-scene">
       <rect x="0" y="0" width="120" height="380" className="sim-blood" />
-      <text className="sim-zone" x="14" y="364">BLOOD</text>
+      <text className="sim-zone" x="14" y="364" aria-hidden="true">BLOOD</text>
       <rect x="140" y="40" width="330" height="300" rx="42" className="sim-cell" />
-      <text className="sim-zone" x="164" y="72">PARIETAL CELL</text>
+      <text className="sim-zone" x="164" y="72" aria-hidden="true">PARIETAL CELL</text>
       <circle cx="260" cy="210" r="46" className="sim-nucleus" />
       <rect x="470" y="0" width="170" height="380" className="sim-lumen" />
-      <text className="sim-zone sim-zone--hot" x="488" y="342">ACID SIDE</text>
-      <text className="sim-zone sim-zone--hot" x="488" y="364">pH ≈ 1</text>
+      <text className="sim-zone sim-zone--hot" x="488" y="342" aria-hidden="true">ACID SIDE</text>
+      <text className="sim-zone sim-zone--hot" x="488" y="364" aria-hidden="true">pH ≈ 1</text>
       {PUMPS.map((y, i) => <Pump key={y} y={y} locked={locked(i)} fresh={s >= 4 && i === 2} />)}
       <motion.g initial={{ opacity: 0 }} animate={{ opacity: withDrug && stage === 0 ? 1 : 0 }} transition={{ duration: 0.6 }}>
         <rect x="34" y="60" width="54" height="24" rx="12" className="sim-capsule" />
@@ -43,7 +43,7 @@ export const MechanismScene = ({ stage, withDrug }) => {
         </motion.g>
       ))}
       <g transform="translate(160 300)">
-        <text className="sim-zone" x="0" y="-8">ACID OUTPUT</text>
+        <text className="sim-zone" x="0" y="-8" aria-hidden="true">ACID OUTPUT</text>
         <rect width="200" height="8" rx="4" className="sim-meter-bg" />
         <motion.rect height="8" rx="4" className="sim-meter" initial={false} animate={{ width: output * 2 }} transition={{ duration: 0.9 }} />
       </g>

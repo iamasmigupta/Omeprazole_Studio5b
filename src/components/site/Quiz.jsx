@@ -20,7 +20,7 @@ export const Quiz = () => {
               <div className="quiz-options">
                 {item.options.map((o, oi) => {
                   const state = pick === undefined ? "" : oi === item.answer ? "is-right" : pick === oi ? "is-wrong" : "is-dim";
-                  return <button key={o} disabled={pick !== undefined} data-testid={`quiz-q${qi + 1}-option-${oi + 1}`} className={`quiz-option ${state}`} onClick={() => setPicks({ ...picks, [qi]: oi })}>{o}{state === "is-right" && <Check size={16} />}{state === "is-wrong" && <X size={16} />}</button>;
+                  return <button key={o} disabled={pick !== undefined} data-testid={`quiz-q${qi + 1}-option-${oi + 1}`} className={`quiz-option ${state}`} aria-selected={pick === oi ? "true" : "false"} onClick={() => setPicks({ ...picks, [qi]: oi })}>{o}{state === "is-right" && <Check size={16} />}{state === "is-wrong" && <X size={16} />}</button>;
                 })}
               </div>
               {pick !== undefined && <p className="quiz-why" data-testid={`quiz-q${qi + 1}-feedback`}><b>{pick === item.answer ? "Correct." : "Not quite."}</b> {item.why}</p>}

@@ -21,9 +21,9 @@ export const MoleculeSection = () => {
         </div>
         <div>
           <div className="part-list" role="tablist" aria-label="Molecule regions">
-            {MOLECULE_PARTS.map((p) => <button role="tab" aria-selected={active === p.id} key={p.id} data-testid={`molecule-part-${p.id}`} className={`part-chip ${active === p.id ? "part-chip--on" : ""}`} onClick={() => setActive(p.id)}>{p.name}</button>)}
+            {MOLECULE_PARTS.map((p) => <button role="tab" aria-controls={`molecule-detail-${p.id}`} aria-selected={active === p.id} id={`molecule-tab-${p.id}`} key={p.id} data-testid={`molecule-part-${p.id}`} className={`part-chip ${active === p.id ? "part-chip--on" : ""}`} onClick={() => setActive(p.id)}>{p.name}</button>)}
           </div>
-          <div className="part-detail" data-testid="molecule-part-detail" aria-live="polite"><span>{part.tag}</span><h3>{part.name}</h3><p>{part.text}</p></div>
+          <div className="part-detail" role="tabpanel" id={`molecule-detail-${active}`} aria-labelledby={`molecule-tab-${active}`} data-testid="molecule-part-detail" aria-live="polite"><span>{part.tag}</span><h3>{part.name}</h3><p>{part.text}</p></div>
           <dl className="fact-grid" data-testid="molecule-facts">{MOLECULE_FACTS.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
         </div>
       </div>

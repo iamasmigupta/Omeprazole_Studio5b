@@ -68,7 +68,7 @@ export const Mechanism = () => {
           <p className="kbd-hint" data-testid="sim-keyboard-hint" aria-hidden="true"><kbd>Space</kbd> play / pause <kbd>←</kbd><kbd>→</kbd> stage <kbd>R</kbd> replay</p>
         </div>
         <div className="step-list" data-testid="mechanism-step-list">
-          {STAGES.map((st, i) => <button data-testid={`mechanism-step-${i + 1}`} className={`step-card ${stage === i ? "step-card--active" : ""}`} key={st.title} onClick={() => { setStage(i); setPlaying(false); }}><span className="step-number">0{i + 1}</span><span><strong>{st.title}</strong><small>{st.short}</small></span></button>)}
+          {STAGES.map((st, i) => <button data-testid={`mechanism-step-${i + 1}`} className={`step-card ${stage === i ? "step-card--active" : ""}`} key={st.title} aria-current={stage === i ? "step" : undefined} onClick={() => { setStage(i); setPlaying(false); }}><span className="step-number">0{i + 1}</span><span><strong>{st.title}</strong><small>{st.short}</small></span></button>)}
         </div>
       </motion.div>
     </section>

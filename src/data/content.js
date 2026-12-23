@@ -8,7 +8,7 @@ export const NAV = [
 ];
 
 export const MOLECULE_PARTS = [
-  { id: "benzimidazole", name: "Benzimidazole core", tag: "THE ANCHOR", text: "A benzene ring fused to a five-membered imidazole ring. In acid, the pyridine's nitrogen attacks this ring's central carbon (C2), joining both halves into the cyclic sulfenamide, the form that attaches to the pump." },
+  { id: "benzimidazole", name: "Benzimidazole core", tag: "THE ANCHOR", text: "A benzene ring fused to a five-membered imidazole ring. In strong acid the pyridine nitrogen is protonated, which triggers rearrangement around the sulfinyl sulfur and forms the cyclic sulfenamide at C2 — the reactive form that attaches to the pump." },
   { id: "sulfinyl", name: "Sulfinyl bridge (S=O)", tag: "THE TRIGGER", text: "In strong acid the molecule rearranges around this sulfur atom, forming a sulfenamide that bonds to a cysteine on the proton pump. The sulfur is also a chiral centre: omeprazole is a 50/50 mix of two mirror-image forms, and the S-form is sold separately as esomeprazole." },
   { id: "pyridine", name: "Pyridine ring", tag: "THE ACID SENSOR", text: "A weak base (pKa ≈ 4). In the very acidic space of a parietal cell it picks up a proton, becomes charged and gets trapped, so the drug collects exactly where the pumps are." },
   { id: "methoxy", name: "Methoxy & methyl groups", tag: "THE FINE-TUNING", text: "These small groups adjust the electron density of the rings. That changes how basic the molecule is and how quickly it switches on in acid." },
