@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>AsmiGupta_Omeprazole_Studio5b_ProcessNote</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:210mm;height:297mm;background:#f4f2ed;color:#101a3a;font:400 8.2pt/1.42 'DM Sans',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;overflow:hidden;display:flex;flex-direction:column}
+header{background:#192856;color:#f4f2ed;padding:10mm 14mm 7mm;position:relative}
+header:after{content:'';position:absolute;right:14mm;top:12mm;width:22mm;height:22mm;border:1px solid rgba(255,255,255,.3);border-radius:50%}
+header:before{content:'';position:absolute;right:28mm;top:15mm;width:3mm;height:3mm;border-radius:50%;background:#ff784f;box-shadow:0 0 12px 4px rgba(255,120,79,.5)}
+.mono{font:500 6.6pt 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.eyebrow{display:flex;gap:8mm;color:#b9c2df}.eyebrow span:first-child{color:#ff784f}
+h1{font:600 30pt/.92 'Playfair Display',serif;letter-spacing:-.04em;margin:5mm 0 3mm}
+h1 em{color:#ff784f}
+.lede{max-width:120mm;color:#c9d0e7;font-size:9pt}
+.strip{background:#ff784f;color:#192856;padding:2.2mm 14mm;display:flex;justify-content:space-between}
+main{padding:6mm 14mm 0;display:grid;grid-template-columns:1fr 1fr;gap:4.5mm 9mm;flex:1;align-content:start}
+section{border-top:1px solid rgba(16,26,58,.25);padding-top:2.6mm}
+section h2{display:flex;gap:3mm;align-items:baseline;margin-bottom:1.8mm}
+section h2 b{font:500 6.6pt 'DM Mono',monospace;color:#ff784f}
+section h2 span{font:600 12.5pt 'Playfair Display',serif;letter-spacing:-.02em}
+p{color:#3e4762}
+ul{list-style:none}li{padding-left:3.5mm;position:relative;color:#3e4762;margin-bottom:.9mm}li:before{content:'↗';position:absolute;left:0;color:#ff784f;font-size:7pt}
+.wide{grid-column:1/-1}
+.src{columns:2;column-gap:9mm}.src li{break-inside:avoid;font-size:7.6pt}
+.swatches{display:flex;gap:2mm;margin-top:2mm}.sw{flex:1;padding:1.6mm 2mm;font:500 6pt 'DM Mono',monospace;color:#f4f2ed}
+.ai{background:#192856;color:#d5dbf0;padding:3.5mm 4.5mm;border-top:0}
+.ai p,.ai li{color:#d5dbf0}.ai h2 span{color:#f4f2ed}.ai strong{color:#ff784f;font-weight:600}
+footer{padding:3.5mm 14mm 6mm;display:flex;justify-content:space-between;color:#66708a;border-top:1px solid rgba(16,26,58,.2);margin:0 14mm;padding-left:0;padding-right:0}
+strong{color:#101a3a;font-weight:600}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <div class="eyebrow mono"><span>Studio 5B · Process note</span><span>Interactive website</span></div>
+  <h1>The Quiet Switch.<br /><em>Omeprazole, decoded.</em></h1>
+  <p class="lede">A one-page rationale for an interactive scientific explainer that makes the invisible molecular mechanism of omeprazole understandable to people who don’t speak fluent science.</p>
+</header>
+<div class="strip mono"><span>AsmiGupta_Omeprazole_Studio5b</span><span>Molecule: omeprazole · C₁₇H₁₉N₃O₃S</span></div>
+<main>
+  <section>
+    <h2><b>01</b><span>Project concept</span></h2>
+    <p>Omeprazole’s action happens out of sight, inside parietal cells, at a scale no one can see. The site turns that into one memorable idea: <strong>a quiet switch that turns down acid at its source</strong>. Nine scroll-driven chapters move from the everyday problem (too much acid), to the molecule itself, to a playable simulation of the mechanism, to comparisons with sucralfate and pantoprazole, a real brand case study (Dr. Reddy’s Omez® 20) and a three-question knowledge check.</p>
+  </section>
+  <section>
+    <h2><b>02</b><span>Research</span></h2>
+    <p>Claims were checked against these sources before being simplified:</p>
+    <ul>
+      <li><strong>Structure:</strong> PubChem (CID 4594): formula, molar mass 345.4 g/mol, IUPAC name, chirality at sulfur.</li>
+      <li><strong>Mechanism:</strong> Shin &amp; Sachs (2008): acid accumulation, sulfenamide activation, covalent binding to Cys813/Cys892, comparison with pantoprazole.</li>
+      <li><strong>Clinical use:</strong> NHS and StatPearls: indications, dosing before meals, ~1 h half-life, CYP2C19 interactions.</li>
+    </ul>
+  </section>
+  <section>
+    <h2><b>03</b><span>Design decisions</span></h2>
+    <ul>
+      <li><strong>Deep indigo</strong> sets a calm, clinical “night-sky” stage; <strong>coral-orange</strong> is reserved as the single signal for acid and activity.</li>
+      <li><strong>Editorial typography:</strong> Playfair Display headlines with italic accents, DM Sans body text and DM Mono labels, like a lab notebook.</li>
+      <li><strong>Scientific illustration:</strong> a hand-coded 2D skeletal structure with tappable regions, a parietal-cell cut-away and an ulcer cross-section.</li>
+      <li><strong>Interactive storytelling:</strong> play, pause, replay, 0.5–2× speed and a with/without toggle let readers learn at their own pace.</li>
+    </ul>
+    <div class="swatches"><div class="sw" style="background:#192856">INDIGO #192856</div><div class="sw" style="background:#ff784f;color:#192856">CORAL #FF784F</div><div class="sw" style="background:#f4f2ed;color:#192856;border:1px solid #ccc">OFF-WHITE #F4F2ED</div></div>
+  </section>
+  <section>
+    <h2><b>04</b><span>Technical implementation</span></h2>
+    <ul>
+      <li><strong>React 19</strong> single-page app, split into small section components, with all text kept in one data file.</li>
+      <li><strong>Framer Motion</strong> for scroll reveals, drug-particle motion between simulation stages, and the animated acid-output meter.</li>
+      <li><strong>Lenis</strong> for smooth momentum scrolling; <strong>CSS keyframes</strong> for H⁺ ion flow, the hero line reveal and the marquee.</li>
+      <li><strong>Inline SVG</strong> drawn from coordinates for the molecule and the simulation; <strong>lucide-react</strong> icons; fonts self-hosted with <strong>Fontsource</strong>.</li>
+      <li>Keyboard shortcuts (Space, ← →, R) and reduced-motion support. Static and responsive (checked from 360 px to 1920 px), with no sign-in and no tracking; deployable to GitHub Pages. This PDF was rendered from HTML with headless Chrome.</li>
+    </ul>
+  </section>
+  <section class="wide ai">
+    <h2><b>05</b><span>AI disclosure</span></h2>
+    <p><strong>ChatGPT (OpenAI):</strong> used for <strong>research</strong>, for understanding omeprazole’s mechanism of action, and for <strong>refining the scientific content</strong>.</p>
+    <p style="margin-top:1.5mm"><strong>Claude (Anthropic):</strong> used for <strong>website development</strong>: frontend coding, UI refinement and the interactive components (molecule structure, mechanism simulation, comparisons and quiz).</p>
+    <p style="margin-top:1.5mm"><strong>Asmi Gupta</strong> chose the molecule and the interactive-website format, set the creative direction and the scientific, brand and accuracy requirements, and reviewed all results. No AI-generated images are used: the Omez® pack photo comes from Apollo Pharmacy’s product listing and the Dr. Reddy’s logo from drreddys.com, credited on the site.</p>
+  </section>
+  <section class="wide">
+    <h2><b>06</b><span>Sources</span></h2>
+    <ul class="src">
+      <li>NHS. Omeprazole. nhs.uk/medicines/omeprazole</li>
+      <li>Shin JM, Sachs G. Pharmacology of proton pump inhibitors. Curr Gastroenterol Rep. 2008;10(6):528–534.</li>
+      <li>StatPearls. Omeprazole (NBK539786); Pantoprazole (NBK499945); Sucralfate (NBK551527).</li>
+      <li>PubChem. Omeprazole, CID 4594.</li>
+      <li>Dr. Reddy’s Laboratories. Our Journey (Omez®, launched 1991). drreddys.com</li>
+      <li>Apollo Pharmacy. Omez 20 mg capsule listing: ₹61.00 per strip of 20 (checked 22 Dec 2026).</li>
+    </ul>
+  </section>
+</main>
+<footer class="mono"><span>The Quiet Switch</span><span>Educational use only · not medical advice</span><span>Asmi Gupta · Studio 5B</span></footer>
+</div>
+</body>
+</html>
